@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galiev Digital Group — веб-студия в Казани</title>
+<meta name="description" content="Galiev Digital Group — команда разработчиков и дизайнеров в Казани. Делаем сайты и веб-приложения любой сложности: от идеи до запуска и поддержки.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="navSentinel" style="position:absolute;top:0;left:0;height:1px;width:1px;"></div>
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="brand" aria-label="Galiev Digital Group">
+      <img src="assets/logo-mark.jpg" alt="Логотип GDG">
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Услуги</a>
+      <a href="#about">О нас</a>
+      <a href="#process">Процесс</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-ghost btn-sm">Обсудить проект</a>
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Разрабатываем сайты и веб-приложения под ключ</h1>
+        <p class="lead">Веб-студия GDG в Казани: дизайн, разработка и поддержка проектов любой сложности, от идеи до запуска.</p>
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn-primary">Обсудить проект</a>
+          <a href="#services" class="btn btn-ghost">Посмотреть услуги</a>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal>
+        <img src="assets/photo3.jpg" alt="Разработчик GDG работает над проектом, вид на ночную Казань">
+        <span class="tag"><span class="dot"></span>Казань</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="pad" id="services">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2>Что мы делаем</h2>
+        <p>Полный цикл веб-разработки: от первого прототипа до запуска и последующей поддержки продукта.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="svc-card svc-featured" data-reveal>
+          <img src="assets/photo2.jpg" alt="Ноутбук с кодом на фоне вечерней Казани">
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Веб-приложения</h3>
+          <p>Сложная логика, личные кабинеты и интеграции с внешними сервисами и API.</p>
+        </div>
+
+        <div class="svc-card svc-b" data-reveal>
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg>
+          </div>
+          <h3>Сайты и лендинги</h3>
+          <p>Корпоративные сайты и лендинги, которые быстро загружаются и приводят заявки.</p>
+        </div>
+
+        <div class="svc-card svc-c" data-reveal>
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M1 1h4l2.6 13.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+          </div>
+          <h3>Интернет-магазины</h3>
+          <p>Каталог, корзина и оплата под ваши процессы продаж.</p>
+        </div>
+
+        <div class="svc-card svc-d" data-reveal>
+          <div class="svc-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-6M12 8V2M4.9 4.9l4.2 4.2M14.9 14.9l4.2 4.2M2 12h6M16 12h6M4.9 19.1l4.2-4.2M14.9 9.1l4.2-4.2"/></svg>
+          </div>
+          <h3>Поддержка</h3>
+          <p>Доработки и техническая поддержка проекта после запуска.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="pad" id="about">
+    <div class="wrap about-grid">
+      <div class="about-img" data-reveal>
+        <img src="assets/photo.jpg" alt="Команда Galiev Digital Group в офисе на фоне ночной Казани">
+      </div>
+      <div class="about-text" data-reveal>
+        <h2>Команда из Казани</h2>
+        <p>Мы — небольшая студия разработчиков и дизайнеров. Работаем напрямую с клиентом, без лишних посредников, и ведём проект от первой встречи до релиза.</p>
+        <p>Берём задачи разной сложности: от простого лендинга до веб-приложения с собственной логикой и интеграциями.</p>
+        <ul class="about-points">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Прямая связь с командой на всех этапах проекта
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Разработка и дизайн под конкретную задачу, без шаблонов
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Поддержка проекта и после запуска
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="pad" id="process">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2>Как мы работаем</h2>
+        <p>Прозрачный процесс на каждом этапе — вы всегда понимаете, что происходит с проектом.</p>
+      </div>
+      <div class="process-grid" data-reveal>
+        <div class="process-step">
+          <span class="num mono">01</span>
+          <h3>Бриф</h3>
+          <p>Обсуждаем задачу, аудиторию и цели проекта.</p>
+        </div>
+        <div class="process-step">
+          <span class="num mono">02</span>
+          <h3>Дизайн</h3>
+          <p>Прототип и визуальный стиль, отражающий ваш бренд.</p>
+        </div>
+        <div class="process-step">
+          <span class="num mono">03</span>
+          <h3>Разработка</h3>
+          <p>Вёрстка, интеграции и тестирование на каждом шаге.</p>
+        </div>
+        <div class="process-step">
+          <span class="num mono">04</span>
+          <h3>Запуск</h3>
+          <p>Публикуем проект и остаёмся на связи для доработок.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section class="pad" id="contact">
+    <div class="wrap">
+      <div class="cta-panel" data-reveal>
+        <h2>Обсудить проект</h2>
+        <p>Расскажите, что нужно сделать, и мы предложим решение и сроки в течение одного-двух дней.</p>
+        <div class="cta-actions">
+          <a href="mailto:rigaliev.net@gmail.com" class="btn btn-primary">Написать на почту</a>
+          <a href="tel:+79393704710" class="btn btn-ghost">Позвонить</a>
+        </div>
+        <div class="cta-contacts">
+          <a href="mailto:rigaliev.net@gmail.com">rigaliev.net@gmail.com</a>
+          <a href="tel:+79393704710">+7 939 370-47-10</a>
+          <span>Казань</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo-mark.jpg" alt="Логотип GDG">
+        <div>
+          <div class="name">Galiev <span class="o">Digital</span> Group</div>
+          <div class="loc">Веб-студия · Казань</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <a href="#services">Услуги</a>
+          <a href="#about">О нас</a>
+          <a href="#process">Процесс</a>
+        </div>
+        <div class="footer-col">
+          <h4>Связь</h4>
+          <a href="mailto:rigaliev.net@gmail.com">rigaliev.net@gmail.com</a>
+          <a href="tel:+79393704710">+7 939 370-47-10</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Galiev Digital Group</span>
+      <span>Сайты и веб-приложения любой сложности</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
